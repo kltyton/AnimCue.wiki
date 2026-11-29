@@ -13,11 +13,15 @@ Welcome to the official documentation for **AnimCue** (`interactive_animation`),
 3. **[Playback & Binding API](Playback-API)**
    Reference for `InteractiveScenes`, `SceneId`, `SceneSubject`, `GeckoSubjects`, `Bindings`, `PlaybackOptions` (including sound/particle handlers and `SceneEffects`), `SceneHandle`, `AlignmentResult`, and `AnimationControls`.
 4. **[Client Rendering & Camera](Client-Rendering-and-Camera)**
-   Reference for `ClientScenes`, `ClientAssets`, custom preview models, camera modes (`AUTO`, `VANILLA`, `FOLLOW`, `LOCKED`), player outer skin layers, PAL / PAL More Rotation bending, and GeckoLib / KBR hooks.
+   Reference for `ClientScenes`, `ClientAssets`, custom preview models, camera modes (`AUTO`, `VANILLA`, `FOLLOW`, `LOCKED`), player outer skin layers, PAL / PlayerAnimator / bendy-lib / PAL More Rotation bending, SimpleBedrockModel (`SBM` v1/v2 & particles), and GeckoLib / KBR hooks.
 5. **[Example Projects & Reference Assets](Examples)**
-   Ready-to-open Blockbench `.bbmodel` projects and exported `.animation.json` examples under `examples/` (excluded from library `.jar` artifacts).
+   Ready-to-open Blockbench `.bbmodel` projects and exported `.animation.json` examples under `examples/` (excluded from library `.jar` artifacts), authored with **[AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)**.
 6. **[Building & Multi-Version Architecture](Building-and-Architecture)**
    Repository layout (`common/src/main`, `common/src/compat`, `targets/*`, `examples/`), building all 8 loader/version targets, optional compatibility properties, and licensing.
+
+## Related Repositories
+
+- **[AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)** — standalone Blockbench (`5.0.0+`) authoring plugin repository for `interactive_animation` scenes, participants, camera tracks, and particle/sound keyframes.
 
 ## Core Design Principles
 
