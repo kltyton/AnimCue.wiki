@@ -1,8 +1,8 @@
 # Example Projects & Reference Assets
 
-[Wiki Home](Home) | [简体中文](示例工程与动画参考)
+[Wiki Home](../Home.md) | [简体中文](../zh/示例工程与动画参考.md)
 
-The repository includes complete **Blockbench `.bbmodel` scene projects** and exported **`.animation.json`** files under [`examples/`](https://github.com/kltyton/AnimCue/blob/main/examples/README.md) so modders and animators can inspect working setups directly.
+The repository includes complete **Blockbench `.bbmodel` scene projects** and exported **`.animation.json`** files under [`examples/`](../../../examples/README.md) so modders and animators can inspect working setups directly.
 
 > **Not Bundled in Release JARs**: `examples/` sits completely outside `common/` and `targets/`. It is excluded from compiled mod `.jar` and `-sources.jar` artifacts.
 
@@ -12,8 +12,8 @@ The repository includes complete **Blockbench `.bbmodel` scene projects** and ex
 
 ### 1. Duel Clash (`duel_clash`)
 
-- **Blockbench Project**: [`examples/duel_clash/duel_clash.bbmodel`](https://github.com/kltyton/AnimCue/blob/main/examples/duel_clash/duel_clash.bbmodel)
-- **Exported Animation**: [`examples/duel_clash/duel_clash.animation.json`](https://github.com/kltyton/AnimCue/blob/main/examples/duel_clash/duel_clash.animation.json)
+- **Blockbench Project**: [`examples/duel_clash/duel_clash.bbmodel`](../../../examples/duel_clash/duel_clash.bbmodel)
+- **Exported Animation**: [`examples/duel_clash/duel_clash.animation.json`](../../../examples/duel_clash/duel_clash.animation.json)
 - **Clip Name**: `animation.example.duel_clash` (`1.6s`)
 
 Demonstrates:
@@ -27,8 +27,8 @@ Demonstrates:
 
 ### 2. Door Interaction (`door_interaction`)
 
-- **Blockbench Project**: [`examples/door_interaction/door_interaction.bbmodel`](https://github.com/kltyton/AnimCue/blob/main/examples/door_interaction/door_interaction.bbmodel)
-- **Exported Animation**: [`examples/door_interaction/door_interaction.animation.json`](https://github.com/kltyton/AnimCue/blob/main/examples/door_interaction/door_interaction.animation.json)
+- **Blockbench Project**: [`examples/door_interaction/door_interaction.bbmodel`](../../../examples/door_interaction/door_interaction.bbmodel)
+- **Exported Animation**: [`examples/door_interaction/door_interaction.animation.json`](../../../examples/door_interaction/door_interaction.animation.json)
 - **Clip Name**: `animation.example.open_door` (`1.4s`)
 
 Demonstrates:

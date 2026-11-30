@@ -1,6 +1,6 @@
 # Building & Multi-Version Architecture
 
-[Wiki Home](Home) | [简体中文](构建与多版本架构)
+[Wiki Home](../Home.md) | [简体中文](../zh/构建与多版本架构.md)
 
 ## Repository Layout (KltytonTemple)
 
@@ -62,4 +62,4 @@ Built distribution artifacts are written to:
 
 ## License
 
-AnimCue is released under the **GNU Lesser General Public License v3.0 or later** (`LGPL-3.0-or-later`). See [LICENSE](https://github.com/kltyton/AnimCue/blob/main/LICENSE) and [COPYING](https://github.com/kltyton/AnimCue/blob/main/COPYING).
+AnimCue is released under the **GNU Lesser General Public License v3.0 or later** (`LGPL-3.0-or-later`). See [LICENSE](../../../LICENSE) and [COPYING](../../../COPYING).
