@@ -1,6 +1,6 @@
 # Building & Multi-Version Architecture
 
-[Wiki Home](../Home.md) | [简体中文](../zh/构建与多版本架构.md)
+[Wiki Home](Home) | [简体中文](构建与多版本架构)
 
 ## Repository Layout (KltytonTemple)
 

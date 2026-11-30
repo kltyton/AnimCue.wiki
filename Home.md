@@ -1,6 +1,6 @@
 # AnimCue Wiki
 
-[English](Home) | [简体中文](Home_zh) · [Back to README](https://github.com/kltyton/AnimCue)
+[English](Home.md) | [简体中文](Home_zh.md) · [Back to README](../../README.md)
 
 Welcome to the official documentation for **AnimCue** (`interactive_animation`), a multi-version, multi-loader interactive animation runtime for Minecraft.
 

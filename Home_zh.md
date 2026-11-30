@@ -1,6 +1,6 @@
 # 合拍（AnimCue）Wiki
 
-[English](Home) | [简体中文](Home_zh) · [返回 README](https://github.com/kltyton/AnimCue/blob/main/README_zh.md)
+[English](Home.md) | [简体中文](Home_zh.md) · [返回 README](../../README_zh.md)
 
 欢迎阅读 **合拍（AnimCue）**（模组 ID：`interactive_animation`）官方开发文档。合拍是一个面向 Minecraft 实体、物品与方块的跨版本、跨加载器多参与者互动动画运行库。
 

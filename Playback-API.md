@@ -1,6 +1,6 @@
 # Playback & Binding API
 
-[Wiki Home](../Home.md) | [简体中文](../zh/播放与绑定API.md)
+[Wiki Home](Home) | [简体中文](播放与绑定API)
 
 All public server/common API types live in `com.kltyton.interactiveanimation.api` (with GeckoLib helpers in `com.kltyton.interactiveanimation.compat.geckolib`).
 

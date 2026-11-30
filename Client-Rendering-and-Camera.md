@@ -1,6 +1,6 @@
 # Client Rendering & Camera
 
-[Wiki Home](../Home.md) | [简体中文](../zh/客户端渲染与镜头.md)
+[Wiki Home](Home) | [简体中文](客户端渲染与镜头)
 
 Client-side helpers live in `com.kltyton.interactiveanimation.client.playback` and `com.kltyton.interactiveanimation.client.render`.
 

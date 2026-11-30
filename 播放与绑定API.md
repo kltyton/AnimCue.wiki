@@ -1,6 +1,6 @@
 # 播放与绑定 API
 
-[Wiki 首页](../Home_zh.md) | [English](../en/Playback-API.md)
+[Wiki 首页](Home_zh) | [English](Playback-API)
 
 合拍的公共服务端/通用 API 位于 `com.kltyton.interactiveanimation.api`，GeckoLib 便捷入口位于 `com.kltyton.interactiveanimation.compat.geckolib`。
 
