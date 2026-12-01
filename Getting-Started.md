@@ -1,6 +1,6 @@
 # Getting Started
 
-[Wiki Home](Home) | [简体中文](快速开始)
+[Wiki Home](../Home.md) | [简体中文](../zh/快速开始.md)
 
 ## Mod Identifiers & Compatibility
 
@@ -12,6 +12,8 @@
 
 | Target Directory | Minecraft | Loader |
 | --- | --- | --- |
+| `targets/fabric-26.3` | 26.3 | Fabric |
+| `targets/neoforge-26.3` | 26.3 | NeoForge |
 | `targets/fabric-26.2` | 26.2 | Fabric |
 | `targets/neoforge-26.2` | 26.2 | NeoForge |
 | `targets/fabric-26.1.2` | 26.1.2 | Fabric |
@@ -36,7 +38,7 @@ repositories {
 dependencies {
     // Examples: interactive_animation-neoforge-1.21.1, interactive_animation-fabric-1.21.1,
     //           interactive_animation-forge-1.20.1, interactive_animation-fabric-26.2
-    implementation "com.kltyton:interactive_animation-<loader>-<mc>:0.4.0"
+    implementation "com.kltyton:interactive_animation-<loader>-<mc>:0.4.1"
 }
 ```
 
@@ -49,7 +51,7 @@ Install the AnimCue JAR matching your Minecraft version and loader alongside you
 [[dependencies.your_mod]]
 modId = "interactive_animation"
 type = "required"
-versionRange = "[0.4.0,)"
+versionRange = "[0.4.1,)"
 ordering = "AFTER"
 side = "BOTH"
 ```
@@ -59,7 +61,7 @@ side = "BOTH"
 [[dependencies.your_mod]]
 modId = "interactive_animation"
 mandatory = true
-versionRange = "[0.4.0,)"
+versionRange = "[0.4.1,)"
 ordering = "AFTER"
 side = "BOTH"
 ```
@@ -67,7 +69,7 @@ side = "BOTH"
 **Fabric (`fabric.mod.json`)**:
 ```json
 "depends": {
-  "interactive_animation": ">=0.4.0"
+  "interactive_animation": ">=0.4.1"
 }
 ```
 

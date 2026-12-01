@@ -1,6 +1,6 @@
 # Animation Format (`interactive_animation:interactions`)
 
-[Wiki Home](Home) | [简体中文](动画格式规范)
+[Wiki Home](../Home.md) | [简体中文](../zh/动画格式规范.md)
 
 AnimCue extends standard Bedrock / GeckoLib / PAL animation JSON files (`format_version: "1.8.0"`) by adding a single top-level `interactive_animation:interactions` object. Files without `interactive_animation:interactions` are ignored by AnimCue.
 

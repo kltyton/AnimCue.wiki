@@ -6,22 +6,23 @@ Welcome to the official documentation for **AnimCue** (`interactive_animation`),
 
 ## Documentation Pages
 
-1. **[Getting Started](Getting-Started)**
+1. **[Getting Started](en/Getting-Started.md)**
    Supported Minecraft/loader targets, adding AnimCue as a dependency, registering animation files, and playing your first multi-actor scene.
-2. **[Animation Format (`interactive_animation:interactions`)](Animation-Format)**
+2. **[Animation Format (`interactive_animation:interactions`)](en/Animation-Format.md)**
    Complete specification of `interactive_animation:interactions`, participant definitions, `interactive_animation:root` transforms, bone channels (`position`, `rotation`, `scale`, `bend`), Catmull-Rom splines, `camera` tracks, `timeline` markers, `sound_effects`, and `particle_effects`.
-3. **[Playback & Binding API](Playback-API)**
+3. **[Playback & Binding API](en/Playback-API.md)**
    Reference for `InteractiveScenes`, `SceneId`, `SceneSubject`, `GeckoSubjects`, `Bindings`, `PlaybackOptions` (including sound/particle handlers and `SceneEffects`), `SceneHandle`, `AlignmentResult`, and `AnimationControls`.
-4. **[Client Rendering & Camera](Client-Rendering-and-Camera)**
+4. **[Client Rendering & Camera](en/Client-Rendering-and-Camera.md)**
    Reference for `ClientScenes`, `ClientAssets`, custom preview models, camera modes (`AUTO`, `VANILLA`, `FOLLOW`, `LOCKED`), player outer skin layers, PAL / PlayerAnimator / bendy-lib / PAL More Rotation bending, SimpleBedrockModel (`SBM` v1/v2 & particles), and GeckoLib / KBR hooks.
-5. **[Example Projects & Reference Assets](Examples)**
+5. **[Example Projects & Reference Assets](en/Examples.md)**
    Ready-to-open Blockbench `.bbmodel` projects and exported `.animation.json` examples under `examples/` (excluded from library `.jar` artifacts), authored with **[AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)**.
-6. **[Building & Multi-Version Architecture](Building-and-Architecture)**
-   Repository layout (`common/src/main`, `common/src/compat`, `targets/*`, `examples/`), building all 8 loader/version targets, optional compatibility properties, and licensing.
+6. **[Building & Multi-Version Architecture](en/Building-and-Architecture.md)**
+   Repository layout (`common/src/main`, `common/src/compat`, `targets/*`, `examples/`), building all 10 loader/version targets (`1.20.1`–`26.3`), optional compatibility properties, and licensing.
 
 ## Related Repositories
 
 - **[AnimCue Studio](https://github.com/kltyton/AnimCue-Studio)** — standalone Blockbench (`5.0.0+`) authoring plugin repository for `interactive_animation` scenes, participants, camera tracks, and particle/sound keyframes.
+- **[Superb Warfare: Boarding](https://github.com/kltyton/SuperbWarfare-Boarding)** — vehicle boarding/dismounting showcase addon powered by AnimCue.
 
 ## Core Design Principles
 

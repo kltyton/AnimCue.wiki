@@ -1,6 +1,6 @@
 # Example Projects & Reference Assets
 
-[Wiki Home](Home) | [简体中文](示例工程与动画参考)
+[Wiki Home](../Home.md) | [简体中文](../zh/示例工程与动画参考.md)
 
 The repository includes complete **Blockbench `.bbmodel` scene projects** and exported **`.animation.json`** files under [`examples/`](../../../examples/README.md) so modders and animators can inspect working setups directly.
 
